@@ -1,0 +1,8 @@
+{
+  "name": "@feature-flag-system/service",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest"
+  }
+}

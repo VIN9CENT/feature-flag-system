@@ -1,0 +1,8 @@
+{
+  "name": "feature-flag-system",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "packageManager": "npm@10.0.0"
+}
