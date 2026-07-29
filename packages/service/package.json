@@ -4,5 +4,17 @@
   "type": "module",
   "scripts": {
     "test": "vitest"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "pg": "^8.2.4"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.1.1",
+    "@types/supertest": "^6.0.0",
+    "supertest": "^7.0.0",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
   }
 }

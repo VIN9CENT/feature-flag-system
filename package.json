@@ -4,5 +4,22 @@
   "workspaces": [
     "packages/*"
   ],
-  "packageManager": "npm@10.0.0"
+  "packageManager": "npm@10.0.0",
+  "scripts": {
+    "build:service": "tsc -p packages/service/tsconfig.build.json",
+    "dev:service": "npm run build:service && node packages/service/dist/server.js",
+    "dev:ui": "npm --prefix packages/admin-ui run dev",
+    "test": "vitest run",
+    "db:start": "docker compose up -d postgres",
+    "db:stop": "docker compose down"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/supertest": "^6.0.0",
+    "supertest": "^7.0.0",
+    "vitest": "^4.1.10"
+  }
 }
